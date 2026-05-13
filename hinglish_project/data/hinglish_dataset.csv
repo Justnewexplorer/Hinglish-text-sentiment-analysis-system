@@ -1,0 +1,153 @@
+text,label,sentiment
+yaar main bahut thaka hoon koi nahi samjhega,Distressed,Negative
+bhai chill kar sab theek ho jayega,Neutral,Positive
+sale gadhe chup kar bakwaas mat kar,Toxic,Negative
+main bahut khush hoon aaj mast din tha,Neutral,Positive
+koi nahi hai mere saath akela hoon bilkul,Distressed,Negative
+teri to main dekhta hoon harami kahin ka,Toxic,Negative
+haan bhai sab badhiya chal raha hai,Neutral,Positive
+nahi ho pa raha kuch bhi samajh nahi aata,Distressed,Negative
+bewakoof hai kya dimag hai nahi tera,Toxic,Negative
+dost sab theek hai tension mat le yaar,Neutral,Positive
+bahut dard ho raha hai andar se koi nahi,Distressed,Negative
+chup ho ja tu sala kuch nahi jaanta,Toxic,Negative
+aaj ka din bahut accha raha mast tha,Neutral,Positive
+please help karo main thak gaya hoon,Distressed,Negative
+teri aukat kya hai bata mujhe idiot,Toxic,Negative
+sab log mujhe ignore karte hain koi care nahi karta,Distressed,Negative
+bhai kal milte hain time milega kya,Neutral,Positive
+tujhe kya lagta hai tu bahut bada hai,Toxic,Negative
+main bilkul akela feel kar raha hoon,Distressed,Negative
+yaar movie dekhne chalte hain aaj,Neutral,Positive
+rona aa raha hai pata nahi kyun,Distressed,Negative
+tu bekaar hai kuch nahi kar sakta,Toxic,Negative
+khana kha liya kya aaj,Neutral,Positive
+andar se toot gaya hoon kuch nahi bachaa,Distressed,Negative
+band kar apna mooh sala gadha,Toxic,Negative
+kal exam hai thoda padh lena chahiye,Neutral,Positive
+koi nahi sun ta meri baat akela hoon main,Distressed,Negative
+haraami kuch kaam ka nahi hai tu,Toxic,Negative
+weather accha hai aaj bahar nikla,Neutral,Positive
+dar lag raha hai sab kuch khatam ho raha hai,Distressed,Negative
+teri maa ki aankh bewakoof kahin ka,Toxic,Negative
+sab theek ho jayega bhai fikr mat kar,Neutral,Positive
+bahut rona aa raha hai samajh nahi aata kya karu,Distressed,Negative
+chup kar bakwaas band kar idiot,Toxic,Negative
+aaj cricket match dekhenge kya,Neutral,Positive
+zindagi mein koi matlab nahi lag raha,Distressed,Negative
+tujhe pata nahi kuch tu gadha hai,Toxic,Negative
+haan yaar mast raha trip,Neutral,Positive
+thak gaya hoon life se kuch nahi chahiye,Distressed,Negative
+sala tu kaam ka nahi hai kuch bhi,Toxic,Negative
+office mein sab badhiya chal raha hai,Neutral,Positive
+please koi baat karo mere se bohot bura lag raha hai,Distressed,Negative
+nikal yahan se bewakoof kahin ka,Toxic,Negative
+chai peete hain yaar,Neutral,Positive
+raat ko neend nahi aati akela parta hoon,Distressed,Negative
+tu samjhega nahi gadha hai tu,Toxic,Negative
+kal holiday hai mast rahega din,Neutral,Positive
+koi umeed nahi bachi ab sab khatam,Distressed,Negative
+banda hai ya janwar chhod yahan se,Toxic,Negative
+gym gaya tha aaj accha laga,Neutral,Positive
+dost ne dhoka diya bohot bura lag raha hai,Distressed,Negative
+tu harami hai seedha baat kar,Toxic,Negative
+lunch mein kya khaya aaj,Neutral,Positive
+khud ko bahut helpless feel kar raha hoon,Distressed,Negative
+bakwaas band kar teri aukaat nahi,Toxic,Negative
+project complete ho gaya finally,Neutral,Positive
+koi samjhega nahi mujhe koi nahi,Distressed,Negative
+bewakoof na ban itna dimag laga,Toxic,Negative
+coding mein maza aa raha hai aaj,Neutral,Positive
+sab chod ke jaana chahta hoon,Distressed,Negative
+sale harami nikal yahan se,Toxic,Negative
+music sun raha tha bahut accha laga,Neutral,Positive
+andar se khali feel ho raha hai,Distressed,Negative
+tu kuch nahi kar sakta bekaar insaan,Toxic,Negative
+bhai kal party hai aana pakka,Neutral,Positive
+rona aa raha hai akele mein,Distressed,Negative
+tujhse baat nahi karni gadha,Toxic,Negative
+serials dekhne wali evening thi aaj,Neutral,Positive
+thak gaya hoon khud se bhi,Distressed,Negative
+sala chup ho ja bakwaas mat kar,Toxic,Negative
+achhi neend aayi kal raat,Neutral,Positive
+koi baat karo please bahut ajeeb feel ho raha hai,Distressed,Negative
+bewakoof banda hai bilkul,Toxic,Negative
+weekend plans kya hain yaar,Neutral,Positive
+feel ho raha hai main sabke liye burden hoon,Distressed,Negative
+teri to dekhte hain harami,Toxic,Negative
+accha khaana khaya aaj,Neutral,Positive
+zindagi boring ho gayi hai kuch nahi hai,Distressed,Negative
+tu idiot hai seedhi baat kar,Toxic,Negative
+movie mast thi kal ki,Neutral,Positive
+bohot rona aa raha hai kuch samajh nahi aata,Distressed,Negative
+sale gadhe nikal,Toxic,Negative
+naya phone liya yaar bahut mast hai,Neutral,Positive
+mere paas koi nahi hai sach mein,Distressed,Negative
+band kar apni mooh harami,Toxic,Negative
+friends ke saath mast time tha,Neutral,Positive
+koi matlab nahi kisi cheez ka,Distressed,Negative
+tu kuch samjhega nahi bekaar hai tu,Toxic,Negative
+padhai mein accha ja raha hai,Neutral,Positive
+khud ko rok nahi paa raha hoon,Distressed,Negative
+nikal bewakoof yahan se,Toxic,Negative
+family ke saath ghumne gaye the mast tha,Neutral,Positive
+please koi help karo bahut bura lag raha hai,Distressed,Negative
+tujhe kya pata kuch bhi gadha,Toxic,Negative
+kaam complete ho gaya aaj,Neutral,Positive
+sab kuch andhera lag raha hai,Distressed,Negative
+sala tu kaam ka nahi,Toxic,Negative
+college mein maza aa raha hai,Neutral,Positive
+koi nahi samjhega mujhe kabhi bhi,Distressed,Negative
+bewakoof banda hai tu bilkul,Toxic,Negative
+ghar pe rest kar raha hoon aaj,Neutral,Positive
+please koi sun lo mujhe,Distressed,Negative
+teri aukat nahi mujhse baat karne ki,Toxic,Negative
+bhai sab mast chal raha hai,Neutral,Positive
+andar se toot raha hoon dheere dheere,Distressed,Negative
+sala chup ho ja tu,Toxic,Negative
+khelo cricket yaar shaam ko,Neutral,Positive
+kab khatam hoga yeh sab mujhse nahi hota,Distressed,Negative
+tu harami hai pakka,Toxic,Negative
+dost ne gift diya bahut khushi hui,Neutral,Positive
+thak gaya hoon sochte sochte,Distressed,Negative
+bewakoof hai tu seedha bol,Toxic,Negative
+picnic pe gaye the bahut mast tha,Neutral,Positive
+andar se khali hoon kuch nahi hai,Distressed,Negative
+sala gadha nikal yahan se,Toxic,Negative
+interview accha gaya aaj,Neutral,Positive
+sab akele chhod dete hain mujhe,Distressed,Negative
+tu kuch nahi jaanta idiot,Toxic,Negative
+naya show dekha mast tha,Neutral,Positive
+help chahiye mujhe kuch samajh nahi aa raha,Distressed,Negative
+haraami seedha baat kar,Toxic,Negative
+shopping ki aaj bahut maza aaya,Neutral,Positive
+rone ka mann hai pata nahi kyun,Distressed,Negative
+banda gadha hai bilkul bekaar,Toxic,Negative
+trip plan ho gaya next month ka,Neutral,Positive
+yeh sab khatam karna chahta hoon,Distressed,Negative
+tu kab sudhrega idiot,Toxic,Negative
+exam mein accha kiya,Neutral,Positive
+dil nahi lag raha kisi cheez mein,Distressed,Negative
+nikal sale yahan se,Toxic,Negative
+garden mein gaya tha subah,Neutral,Positive
+sab kuch meaningless lag raha hai,Distressed,Negative
+gadha hai tu bilkul,Toxic,Negative
+bhai kal milte hain pakka,Neutral,Positive
+koi nahi hai mere liye,Distressed,Negative
+chup ho ja bewakoof,Toxic,Negative
+khana ghar pe bana aaj mast tha,Neutral,Positive
+kab tak yeh sab chalta rahega,Distressed,Negative
+sale harami kya chahiye tujhe,Toxic,Negative
+book padh raha tha acchi thi,Neutral,Positive
+feel ho raha hai sab kuch useless hai,Distressed,Negative
+tujhse baat nahi karni gadha hai tu,Toxic,Negative
+yaar badminton khela kal mast tha,Neutral,Positive
+please koi mere paas raho,Distressed,Negative
+tu bekaar hai kuch mat bol,Toxic,Negative
+coding project submit ho gayi,Neutral,Positive
+andar kuch toot gaya hai,Distressed,Negative
+sala tu harami hai,Toxic,Negative
+concert gaye the mast tha,Neutral,Positive
+rona aa raha hai bina kisi wajah ke,Distressed,Negative
+idiot hai tu seedha baat kar,Toxic,Negative
+aaj ka din productive tha,Neutral,Positive
